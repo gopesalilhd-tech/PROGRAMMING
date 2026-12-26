@@ -8,6 +8,7 @@ public class pattern2{
         for(int i=1; i<=m; i++){
             //inner loop
             for(int j=1; j<=n; j++){
+                //cell
                 if(i==1 || j==1 ||i==m || j==n){
                     System.out.print("*");
                 } else {
